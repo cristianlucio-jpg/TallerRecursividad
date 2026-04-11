@@ -1,0 +1,29 @@
+# Taller de Estructuras Lineales - Arreglos, Arraylist y Matrices
+
+# Datos del Estudiante
+-**Nombre:** Cristian Alexis Lucio Narvaez
+-**Asignatura:** Estructuras de Datos Lineales
+-**Profesor:** Manuel Arturo Melo Legarda
+
+## Descripcion del Taller 
+Este repositorio contiene la solucion completa al taller de **Taller de Recursividad** con ejercicios de Arreglos, Arraylist y Matrices.
+
+## Estructura del Proyecto
+Taller-Recursividad/
+│
+├── src/
+│   ├── CocienteRestando.java
+│   ├── FactorialLeido.java
+│   ├── FuncionAckermann.java
+│   ├── InvertidoNumeroLeido.java
+│   ├── MaximoComunDivisor.java
+│   ├── MultiplicacionSumando.java
+│   ├── PotenciaDatosLeidos.java
+│   ├── SerieFibonacci.java
+│   ├── SumaMatriz.java
+│   ├── SumandoVector.java
+│   ├── SumarDigitos.java
+│   ├── SumatoriaLeida.java
+│   └── SumatoriaLeidaAscendente.java
+│
+└── README.md
